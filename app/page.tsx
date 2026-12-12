@@ -4,14 +4,14 @@ export default function Page() {
   return (
     <section>
       <h1 className="mb-8 text-2xl font-semibold tracking-tighter">
-        My Portfolio
+        Josiah's Portfolio
       </h1>
       <p className="mb-4">
-        {`I'm a Vim enthusiast and tab advocate, finding unmatched efficiency in
-        Vim's keystroke commands and tabs' flexibility for personal viewing
-        preferences. This extends to my support for static typing, where its
-        early error detection ensures cleaner code, and my preference for dark
-        mode, which eases long coding sessions by reducing eye strain.`}
+        {`I am an undergraduate in the National University of Singapore undertaking a Degree in Robotics and Machine Intelligence. 
+          Additionally, I have a Diploma in Mechatronics and Robotics from Singapore Polytechnic providing me with hands-on experience in automation and system integration. 
+          My National Service as a Logistics Officer enhanced my leadership, organizational, and problem-solving skills in fast-paced environments. 
+          Moreover, I have worked as an Assistant Engineer in Lincstech Circuits Pte Ltd managing interns while assisting in the Mechanical Process Engineering Department.
+          I am eager to apply my technical expertise and continue growing professionally in the field of automation, robotics and people management.`}
       </p>
       <div className="my-8">
         <BlogPosts />
